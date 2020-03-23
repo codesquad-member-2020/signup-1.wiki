@@ -4,6 +4,6 @@
 - FrontEnd 🐥 - Ed 
 - iOS 🙆🏻‍♀️- Lena
 
-## Ground Rule
+## Index
 
-[Ground Rule](./Ground-Rule)
+### [Ground Rule](./Ground-Rule)
