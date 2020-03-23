@@ -5,5 +5,5 @@ FrontEnd 🐥 - Ed
 iOS 🙆🏻‍♀️- Lena
 
 Scrum
-
+<br>
 [Ground Rule](https://github.com/codesquad-memeber-2020/signup-1.wiki.git)
