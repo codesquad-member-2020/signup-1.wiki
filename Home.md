@@ -1,9 +1,9 @@
-Welcome to the signup-1 wiki!
+# Welcome to the signup-1 wiki!
 
-BackEnd 🔙 - Jay,Dion
-FrontEnd 🐥 - Ed 
-iOS 🙆🏻‍♀️- Lena
+- BackEnd 🔙 - Jay, Dion
+- FrontEnd 🐥 - Ed 
+- iOS 🙆🏻‍♀️- Lena
 
-Scrum
-<br>
+## Scrum
+
 [Ground Rule](https://github.com/codesquad-memeber-2020/signup-1.wiki.git)
