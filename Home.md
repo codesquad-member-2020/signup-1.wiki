@@ -4,6 +4,6 @@
 - FrontEnd 🐥 - Ed 
 - iOS 🙆🏻‍♀️- Lena
 
-## Scrum
+## Ground Rule
 
 [Ground Rule](./Ground-Rule)
