@@ -9,3 +9,4 @@
 ## Index
 
 ### [Ground Rule](./Ground-Rule)
+### [Scrum](./Scrum)
