@@ -2,6 +2,8 @@
 
 ## Commit Message 
 
+### Form
+
 ```
 [이슈 번호] 커밋 타입: 커밋 제목
 
