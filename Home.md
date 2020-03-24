@@ -6,5 +6,5 @@
 
 ## Index
 
-### [Ground Rule](./Ground-Rule)
-### [Scrum](./Scrum)
+- [Ground Rule](./Ground-Rule)
+- [Scrum](./Scrum)
